@@ -2,86 +2,53 @@ Welcome to the nootropedia-piracetam wiki!
 
 Here are a list of the nootropics for which we would like to create software for tracking purposes. With this software integrated into the complex human system, we may better understand how the drugs are interacting with the human brain.
 
+Piracetam is a main nootropic in the racetam family. There are several others, but this was the first one developed in the 1960s.
 https://www.nootropedia.com/piracetam/ 
+
+Aniracetam is the second nootropic within the racetam family. Usually it is a fast-acting nootropic involved with creativity, but is also fat soluble.
 https://www.nootropedia.com/aniracetam/
+
+Oxiracetam is typically utilized as a tool for brain recovery. This has a number of advantages, but can be utilized with brain trauma and other instances.
 https://www.nootropedia.com/oxiracetam/
+
+Pramiracetam is another drug that has cognitive enhancing effects within the family, but is quite new.
 https://www.nootropedia.com/pramiracetam/
+
+Phenylpiracetam is one of the most effective and modern nootropics within this class of drugs.
 https://www.nootropedia.com/phenylpiracetam/
+
+Coluracetam is a HACU racetam drug.
 https://www.nootropedia.com/coluracetam/
+
+Noopept is not part of the racetam family, but has similar mechanisms.
 https://www.nootropedia.com/noopept/
+
+Modafinil is a popular wakefulness agent and nootropic compound.
 https://www.nootropedia.com/modafinil/
+
+Sulbutiamine is a anti-fatigue agent specifically focused on thiamine for the brain.
 https://www.nootropedia.com/sulbutiamine/
+
+Bacopa monnieri is an ancient Ayurvedic herb that is used for memory and general cognition.
 https://www.nootropedia.com/bacopa-monnieri/
+
+Panax ginseng is a traditional nootropic from Chinese medicine with memory and cognitive benefits.
 https://www.nootropedia.com/panax-ginseng/
+
+Ginkgo biloba is a memory enhancer with questionable research in Chinese medicine.
 https://www.nootropedia.com/ginkgo-biloba/
+
+Vinpocetine is an extract found in a specific plant for cognitive purposes.
 https://www.nootropedia.com/vinpocetine/
+
+L-theanine is found in green tea and is used for relaxation and improving alpha brain waves.
 https://www.nootropedia.com/l-theanine/
+
+The alpha GPC choline source is one of the most effective for producing cognitive benefits.
 https://www.nootropedia.com/alpha-gpc/
+
+Citicoline is also known as CDP choline and has many benefits for cognition (similar to alpha GPC)
 https://www.nootropedia.com/citicoline/
+
+Mucuna pruriens is a traditional plant from Africa that can increase L-DOPA and dopamine.
 https://www.nootropedia.com/mucuna-pruriens/
-https://www.nootropedia.com/l-tyrosine/
-https://www.nootropedia.com/phenibut/
-https://www.nootropedia.com/fish-oil/
-https://www.nootropedia.com/rhodiola-rosea/
-https://www.nootropedia.com/ashwagandha/
-https://www.nootropedia.com/l-carnitine/
-https://www.nootropedia.com/kava/
-https://www.nootropedia.com/lemon-balm/
-https://www.nootropedia.com/valerian-root/
-https://www.nootropedia.com/lions-mane/
-https://www.nootropedia.com/coq10/
-https://www.nootropedia.com/curcumin
-https://www.nootropedia.com/reishi/
-https://www.nootropedia.com/astaxanthin/
-https://www.nootropedia.com/chaga/
-http://www.nootropedia.com/tongkat-ali/
-https://www.nootropedia.com/dhea/
-https://www.nootropedia.com/kratom/
-https://www.nootropedia.com/phosphatidylserine/
-https://www.nootropedia.com/shilajit/
-https://www.nootropedia.com/huperzine-a/
-https://www.nootropedia.com/adrafinil/
-https://www.nootropedia.com/centrophenoxine/
-https://www.nootropedia.com/5-htp/
-https://www.nootropedia.com/inositol/
-https://www.nootropedia.com/gaba/
-https://www.nootropedia.com/armodafinil/
-https://www.nootropedia.com/phenylethylamine/
-https://www.nootropedia.com/dmae/
-https://www.nootropedia.com/n-acetyl-l-tyrosine/
-https://www.nootropedia.com/uridine/
-https://www.nootropedia.com/semax/
-https://www.nootropedia.com/tianeptine/
-https://www.nootropedia.com/holy-basil/
-https://www.nootropedia.com/same/
-https://www.nootropedia.com/st-johns-wort/
-https://www.nootropedia.com/fasoracetam/
-https://www.nootropedia.com/prl-8-53/
-https://www.nootropedia.com/magnesium-glycinate/
-https://www.nootropedia.com/green-tea-extract/
-https://www.nootropedia.com/alpha-lipoic-acid/
-https://www.nootropedia.com/forskolin/
-https://www.nootropedia.com/creatine/
-https://www.nootropedia.com/quercetin/
-https://www.nootropedia.com/methylene-blue/
-https://www.nootropedia.com/sunifram/
-https://www.nootropedia.com/vitamin-d/
-https://www.nootropedia.com/resveratrol/
-https://www.nootropedia.com/beta-hydroxybutyrate/
-https://www.nootropedia.com/hordenine-hcl/
-https://www.nootropedia.com/theobromine/
-https://www.nootropedia.com/pqq/
-https://www.nootropedia.com/vitamin-b1/
-https://www.nootropedia.com/vitamin-b3/
-https://www.nootropedia.com/vitamin-b5/
-https://www.nootropedia.com/vitamin-b6/
-https://www.nootropedia.com/vitamin-b12/
-https://www.nootropedia.com/vitamin-c/
-https://www.nootropedia.com/piperine/
-https://www.nootropedia.com/artichoke-extract/
-https://www.nootropedia.com/southern-ginseng/
-https://www.nootropedia.com/dl-phenylalanine/
-https://www.nootropedia.com/taurine/
-https://www.nootropedia.com/lithium-orotate/
-https://www.nootropedia.com/magnesium-threonate/
-https://www.nootropedia.com/zinc-picolinate/
